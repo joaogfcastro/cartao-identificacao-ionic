@@ -1,0 +1,7 @@
+{
+  "name": "cartao-ionic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
